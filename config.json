@@ -1,0 +1,8 @@
+{
+  "listen": ":30443",
+  "remote": "151.101.1.242:443",
+  "method": "ttl",
+  "fake_sni": "pypi.org",
+  "ttl": 8,
+  "queue": 1
+}
